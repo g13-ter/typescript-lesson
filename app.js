@@ -1,15 +1,12 @@
 "use strict";
-function addOrCombine(data1, data2) {
-    let result;
-    if (typeof data1 === 'number' && typeof data2 === 'number') {
-        result = data1 + data2;
-    }
-    else {
-        result = data1.toString() + data2.toString();
-    }
-    return result;
+function sum(num1, num2) {
+    return num1 + num2;
 }
-const combineNumbers = addOrCombine(3, 4);
-console.log(combineNumbers);
-const combineString = addOrCombine("pinoy", "freecoder");
-console.log(combineString);
+function getResult(num) {
+    let resultString = `Result :${num} `;
+    return resultString;
+}
+let AddorGetResult;
+let GetResultFunction;
+AddorGetResult = sum;
+GetResultFunction = getResult;
