@@ -1,12 +1,16 @@
 "use strict";
-function sum(num1, num2) {
-    return num1 + num2;
+let userData;
+let trueData;
+userData = 'now';
+userData = 5;
+if (typeof userData === "string") {
+    trueData = userData;
 }
-function getResult(num) {
-    let resultString = `Result :${num} `;
-    return resultString;
+function generateErrorCode(description, errorCode) {
+    throw { message: description, code: errorCode };
 }
-let AddorGetResult;
-let GetResultFunction;
-AddorGetResult = sum;
-GetResultFunction = getResult;
+function infiniteLoop() {
+    while (true) { }
+}
+generateErrorCode("Error happened", 502);
+infiniteLoop();
